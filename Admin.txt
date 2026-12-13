@@ -1,0 +1,3 @@
+Admin 123456
+Manager abc123
+Root rootpass
